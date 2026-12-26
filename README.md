@@ -1,4 +1,4 @@
-Zippto Night Owl
+# Zippto Night Owl
 
 **Are late-night grocery orders making or losing money?**
 
@@ -23,8 +23,7 @@ The interactive dashboard includes:
 <img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 15 36 AM" src="https://github.com/user-attachments/assets/aa0d99bb-472d-4f81-8eb0-a3b4db9a101a" />
 <img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 15 56 AM" src="https://github.com/user-attachments/assets/1e2ba3c1-b340-4dd6-90ed-bce958043d40" />
 <img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 16 20 AM" src="https://github.com/user-attachments/assets/7a9ffcf8-6b77-4add-93eb-dbba9c57ac27" />
-![Uploading Screenshot 2026-12-27 at 2.16.33 AM.png…]()
-<img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 16 33 AM" src="https://github.com/user-attachments/assets/86fc8226-6bd0-41cd-bc5b-325b326ad22b" />#
+<img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 16 33 AM" src="https://github.com/user-attachments/assets/86fc8226-6bd0-41cd-bc5b-325b326ad22b" />
 
 A complete, reproducible analytics project for the India AI Open Round 2 Data Analyst (Gen AI) challenge. It includes a data-cleaning pipeline, DuckDB analytical database, SQL answers to all 12 business questions, a responsive Streamlit dashboard, experiment analysis, tests and a CFO decision memo.
 
