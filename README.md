@@ -1,6 +1,29 @@
-# Zippto Night Owl
+<img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 16 33 AM" src="https://github.com/user-attachments/assets/86fc8226-6bd0-41cd-bc5b-325b326ad22b" /># Zippto Night Owl
 
 **Are late-night grocery orders making or losing money?**
+
+\<p align="center">   \<a href="[https://zippto-night-owl-45.streamlit.app/](https://zippto-night-owl-45.streamlit.app/)">\<strong>🚀 View Live Dashboard\</strong>\</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/Aaryanb45/zippto-night-owl](https://github.com/Aaryanb45/zippto-night-owl)">GitHub Repository\</a> \</p>
+
+**Live Demo:** [https://zippto-night-owl-45.streamlit.app/](https://zippto-night-owl-45.streamlit.app/)
+
+A complete, end-to-end Business Intelligence project analyzing late-night grocery delivery economics using Python, Streamlit, DuckDB, SQL, Pandas and Plotly.
+
+
+## Dashboard Preview
+
+The interactive dashboard includes:
+
+- Executive Overview
+- Unit Economics
+- Experiment Analysis
+- Data Quality
+- 12 Business Questions
+
+<img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 15 15 AM" src="https://github.com/user-attachments/assets/8c48c964-bf87-4134-94cb-e3faab637bb1" />
+<img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 15 36 AM" src="https://github.com/user-attachments/assets/aa0d99bb-472d-4f81-8eb0-a3b4db9a101a" />
+<img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 15 56 AM" src="https://github.com/user-attachments/assets/1e2ba3c1-b340-4dd6-90ed-bce958043d40" />
+<img width="1470" height="956" alt="Screenshot 2026-12-27 at 2 16 20 AM" src="https://github.com/user-attachments/assets/7a9ffcf8-6b77-4add-93eb-dbba9c57ac27" />
+![Uploading Screenshot 2026-12-27 at 2.16.33 AM.png…]()
 
 A complete, reproducible analytics project for the India AI Open Round 2 Data Analyst (Gen AI) challenge. It includes a data-cleaning pipeline, DuckDB analytical database, SQL answers to all 12 business questions, a responsive Streamlit dashboard, experiment analysis, tests and a CFO decision memo.
 
