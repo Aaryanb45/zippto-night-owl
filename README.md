@@ -1,16 +1,11 @@
-
 # Zippto Night Owl
 
 **Are late-night grocery orders making or losing money?**
 
 <p align="center">
-  <a href="https://zippto-night-owl-45.streamlit.app/">
-    <strong>🚀 View Live Dashboard</strong>
-  </a>
+  <a href="https://zippto-night-owl-45.streamlit.app/"><strong>🚀 View Live Dashboard</strong></a>
   &nbsp; | &nbsp;
-  <a href="https://github.com/Aaryanb45/zippto-night-owl">
-    GitHub Repository
-  </a>
+  <a href="https://github.com/Aaryanb45/zippto-night-owl">GitHub Repository</a>
 </p>
 
 **Live Demo:** https://zippto-night-owl-45.streamlit.app/
@@ -27,24 +22,34 @@ The interactive dashboard includes:
 - Data Quality
 - 12 Business Questions
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/8c48c964-bf87-4134-94cb-e3faab637bb1" width="100%" alt="Zippto Executive Overview"/>
-</p>
+### 1. Executive Overview
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/aa0d99bb-472d-4f81-8eb0-a3b4db9a101a" width="100%" alt="Zippto Unit Economics"/>
+  <img src="https://github.com/user-attachments/assets/28c025de-8941-4c11-ae03-84d210704631" width="100%" alt="Zippto Executive Overview"/>
 </p>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/1e2ba3c1-b340-4dd6-90ed-bce958043d40" width="100%" alt="Zippto Experiment Analysis"/>
-</p>
+### 2. Unit Economics
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7a9ffcf8-6b77-4add-93eb-dbba9c57ac27" width="100%" alt="Zippto Data Quality"/>
+  <img src="https://github.com/user-attachments/assets/1582df69-b1db-42b7-94b9-de9b45ac2af0" width="100%" alt="Zippto Unit Economics"/>
 </p>
 
+### 3. Experiment Analysis
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/86fc8226-6bd0-41cd-bc5b-325b326ad22b" width="100%" alt="Zippto Business Questions"/>
+  <img src="https://github.com/user-attachments/assets/cf7c5dd6-9773-4977-bb96-abffeb23dc3b" width="100%" alt="Zippto Experiment Analysis"/>
+</p>
+
+### 4. Data Quality
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d7db9a3f-8b30-41fd-a176-2bea62480eed" width="100%" alt="Zippto Data Quality"/>
+</p>
+
+### 5. Business Questions
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6b3051d9-e2be-4298-b1ea-31c1ce124c8b" width="100%" alt="Zippto Business Questions"/>
 </p>
 
 A complete, reproducible analytics project for the India AI Open Round 2 Data Analyst (Gen AI) challenge.
@@ -101,11 +106,10 @@ zippto_night_owl/
 └── ui/
 ```
 
-## Dashboard
+## Dashboard Links
 
-**Live application:** https://zippto-night-owl-45.streamlit.app/
-
-**Source code:** https://github.com/Aaryanb45/zippto-night-owl
+- **Live Application:** https://zippto-night-owl-45.streamlit.app/
+- **GitHub Repository:** https://github.com/Aaryanb45/zippto-night-owl
 
 ---
 
